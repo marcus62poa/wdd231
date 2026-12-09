@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover online and in-person services or offer your own skills through the Fosster marketplace.">
+    <meta name="author" content="Marcus de Souza Gomes">
+    <title>Home | Fosster</title>
+    <meta property="og:title" content="Home | Fosster">
+    <meta property="og:description" content="Discover online and in-person services or offer your own skills through the Fosster marketplace.">
+    <meta property="og:image" content="https://marcus62poa.github.io/wdd231/project/images/brand.png">
+    <meta property="og:url" content="https://marcus62poa.github.io/wdd231/project/index.html">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&amp;family=Roboto:wght@400;500&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/fosster.css">
+    <script type="module" src="scripts/common.js"></script>
+    <script type="module" src="scripts/home.js"></script>
+</head>
+<body>
+    <header><a class="brand" href="index.html">Fosster</a><button id="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav">&#9776;</button></header>
+    <nav id="main-nav"><ul><li><a href="index.html" class="active" aria-current="page">Home</a></li><li><a href="services.html">Find Services</a></li><li><a href="offer.html">Offer a Service</a></li></ul></nav>
+    <main>
+        <section class="hero home-hero">
+            <div class="hero-copy">
+                <p class="eyebrow">YOUR SKILLS. YOUR WORLD.</p>
+                <h1>Find the right help.<br>Share what you do best.</h1>
+                <p>Explore online and in-person services, from learning a language to improving your home.</p>
+                <form class="search" action="services.html" method="get">
+                    <label for="search">What service do you need?</label>
+                    <div><input id="search" name="q" type="search" placeholder="Try web development" required><button>Search</button></div>
+                </form>
+                <div class="actions"><a class="button secondary" href="offer.html">Offer a Service</a><a class="browse-link" href="services.html">Explore all services →</a></div>
+            </div>
+            <div class="hero-panel">
+                <p class="eyebrow">EXPLORE THE MARKETPLACE</p>
+                <div class="hero-stat"><strong>15</strong><span>Sample services</span></div>
+                <div class="hero-stat"><strong>6</strong><span>Service categories</span></div>
+                <div class="hero-stat"><strong>2</strong><span>Ways to connect: online or in person</span></div>
+            </div>
+        </section>
+        <section><h2>Explore popular categories</h2><div class="cards category-grid">
+            <a class="card category" href="services.html?category=Health"><span aria-hidden="true">♥</span>Health<small>Wellness and fitness</small></a>
+            <a class="card category" href="services.html?category=Education"><span aria-hidden="true">✎</span>Education<small>Learn something new</small></a>
+            <a class="card category" href="services.html?category=Technology"><span aria-hidden="true">⌘</span>Technology<small>Digital skills and support</small></a>
+            <a class="card category" href="services.html?category=Home+Services"><span aria-hidden="true">⌂</span>Home Services<small>Help around the house</small></a>
+            <a class="card category" href="services.html?category=Business"><span aria-hidden="true">▥</span>Business<small>Grow your career</small></a>
+            <a class="card category" href="services.html?category=Languages"><span aria-hidden="true">◎</span>Languages<small>Connect through words</small></a>
+        </div></section>
+        <section><h2>Featured Services</h2><div id="featured" class="cards" aria-live="polite"></div></section>
+        <section><h2>How Fosster Works</h2><div class="cards"><article class="card"><h3>1. Search</h3><p>Explore services by category or keyword.</p></article><article class="card"><h3>2. Choose</h3><p>Compare prices and service formats.</p></article><article class="card"><h3>3. Connect</h3><p>Explore service details or submit your own offer.</p></article></div></section><section class="home-cta"><div><h2>Turn your skills into opportunities.</h2><p>Tell us what you do and create a sample service offer.</p></div><a class="button" href="offer.html">Offer a Service</a></section><p class="notice">This educational prototype uses fictional service listings. No real bookings or payments are processed.</p>
+    </main>
+    <footer><div><strong>Fosster</strong><p>Find a service. Offer your skills.</p><p>Educational marketplace demonstration</p></div><div><p>WDD231 Individual Project</p><p>Marcus de Souza Gomes</p><p>&copy; <span id="currentyear"></span> Fosster</p><p id="lastModified"></p></div></footer>
+</body>
+</html>

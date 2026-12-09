@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "title": "English Lessons",
+    "category": "Languages",
+    "format": "Online",
+    "price": 18,
+    "provider": "Demo Provider 1",
+    "description": "Sample english lessons service offered online. Contact and scheduling are not available in this educational demonstration.",
+    "image": "images/english-lessons.webp"
+  },
+  {
+    "id": 2,
+    "title": "Spanish Conversation",
+    "category": "Languages",
+    "format": "Online",
+    "price": 15,
+    "provider": "Demo Provider 2",
+    "description": "Sample spanish conversation service offered online. Contact and scheduling are not available in this educational demonstration.",
+    "image": "images/spanish-conversation.webp"
+  },
+  {
+    "id": 3,
+    "title": "Math Tutoring",
+    "category": "Education",
+    "format": "Online",
+    "price": 22,
+    "provider": "Demo Provider 3",
+    "description": "Sample math tutoring service offered online. Contact and scheduling are not available in this educational demonstration.",
+    "image": "images/math-tutoring.webp"
+  },
+  {
+    "id": 4,
+    "title": "Piano Lessons",
+    "category": "Education",
+    "format": "In person",
+    "price": 30,
+    "provider": "Demo Provider 4",
+    "description": "Sample piano lessons service offered in person. Contact and scheduling are not available in this educational demonstration.",
+    "image": "images/piano-lessons.webp"
+  },
+  {
+    "id": 5,
+    "title": "Web Development",
+    "category": "Technology",
+    "format": "Online",
+    "price": 45,
+    "provider": "Demo Provider 5",
+    "description": "Sample web development service offered online. Contact and scheduling are not available in this educational demonstration.",
+    "image": "images/web-development.webp"
+  },
+  {
+    "id": 6,
+    "title": "Computer Support",
+    "category": "Technology",
+    "format": "Online",
+    "price": 25,
+    "provider": "Demo Provider 6",
+    "description": "Sample computer support service offered online. Contact and scheduling are not available in this educational demonstration.",
+    "image": "images/computer-support.webp"
+  },
+  {
+    "id": 7,
+    "title": "Graphic Design",
+    "category": "Technology",
+    "format": "Online",
+    "price": 35,
+    "provider": "Demo Provider 7",
+    "description": "Sample graphic design service offered online. Contact and scheduling are not available in this educational demonstration.",
+    "image": "images/graphic-design.webp"
+  },
+  {
+    "id": 8,
+    "title": "Electrical Repairs",
+    "category": "Home Services",
+    "format": "In person",
+    "price": 40,
+    "provider": "Demo Provider 8",
+    "description": "Sample electrical repairs service offered in person. Contact and scheduling are not available in this educational demonstration.",
+    "image": "images/electrical-repairs.webp"
+  },
+  {
+    "id": 9,
+    "title": "House Cleaning",
+    "category": "Home Services",
+    "format": "In person",
+    "price": 28,
+    "provider": "Demo Provider 9",
+    "description": "Sample house cleaning service offered in person. Contact and scheduling are not available in this educational demonstration.",
+    "image": "images/house-cleaning.webp"
+  },
+  {
+    "id": 10,
+    "title": "Furniture Assembly",
+    "category": "Home Services",
+    "format": "In person",
+    "price": 32,
+    "provider": "Demo Provider 10",
+    "description": "Sample furniture assembly service offered in person. Contact and scheduling are not available in this educational demonstration.",
+    "image": "images/furniture-assembly.webp"
+  },
+  {
+    "id": 11,
+    "title": "Business Planning",
+    "category": "Business",
+    "format": "Online",
+    "price": 50,
+    "provider": "Demo Provider 11",
+    "description": "Sample business planning service offered online. Contact and scheduling are not available in this educational demonstration.",
+    "image": "images/business-planning.webp"
+  },
+  {
+    "id": 12,
+    "title": "Resume Review",
+    "category": "Business",
+    "format": "Online",
+    "price": 20,
+    "provider": "Demo Provider 12",
+    "description": "Sample resume review service offered online. Contact and scheduling are not available in this educational demonstration.",
+    "image": "images/resume-review.webp"
+  },
+  {
+    "id": 13,
+    "title": "Accounting Support",
+    "category": "Business",
+    "format": "Online",
+    "price": 35,
+    "provider": "Demo Provider 13",
+    "description": "Sample accounting support service offered online. Contact and scheduling are not available in this educational demonstration.",
+    "image": "images/accounting-support.webp"
+  },
+  {
+    "id": 14,
+    "title": "Fitness Coaching",
+    "category": "Health",
+    "format": "Online",
+    "price": 25,
+    "provider": "Demo Provider 14",
+    "description": "Sample fitness coaching service offered online. Contact and scheduling are not available in this educational demonstration.",
+    "image": "images/fitness-coaching.webp"
+  },
+  {
+    "id": 15,
+    "title": "Nutrition Education",
+    "category": "Health",
+    "format": "Online",
+    "price": 30,
+    "provider": "Demo Provider 15",
+    "description": "Sample nutrition education service offered online. Contact and scheduling are not available in this educational demonstration.",
+    "image": "images/nutrition-education.webp"
+  }
+]

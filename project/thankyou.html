@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review the sample service information submitted through the Fosster offer form.">
+    <meta name="author" content="Marcus de Souza Gomes">
+    <title>Service Summary | Fosster</title>
+    <meta property="og:title" content="Service Summary | Fosster">
+    <meta property="og:description" content="Review the sample service information submitted through the Fosster offer form.">
+    <meta property="og:image" content="https://marcus62poa.github.io/wdd231/project/images/brand.png">
+    <meta property="og:url" content="https://marcus62poa.github.io/wdd231/project/thankyou.html">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&amp;family=Roboto:wght@400;500&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/fosster.css">
+    <script type="module" src="scripts/common.js"></script>
+    <script type="module" src="scripts/thankyou.js"></script>
+</head>
+<body>
+    <div class="confetti-container" aria-hidden="true"></div>
+    <header><a class="brand" href="index.html">Fosster</a><button id="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav">&#9776;</button></header>
+    <nav id="main-nav"><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Find Services</a></li><li><a href="offer.html">Offer a Service</a></li></ul></nav>
+    <main>
+        <h1>Thank You!</h1><p class="intro">Review your submitted service information below.</p><section class="card summary"><h2>Your service offer</h2><dl id="application-info"></dl><div id="submitted-photos" class="photo-preview"></div><a class="button" href="offer.html">Create Another Offer</a></section>
+    </main>
+    <footer><div><strong>Fosster</strong><p>Find a service. Offer your skills.</p><p>Educational marketplace demonstration</p></div><div><p>WDD231 Individual Project</p><p>Marcus de Souza Gomes</p><p>&copy; <span id="currentyear"></span> Fosster</p><p id="lastModified"></p></div></footer>
+</body>
+</html>
